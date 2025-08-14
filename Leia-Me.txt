@@ -1,0 +1,16 @@
+	------------------PROJETO TECHSOL LTDA ----------------
+
+
+- Documento contendo instruções relativas ao detalhamento do projeto TechSol Ltda, que consta como uma empresa fictícia voltada para a prestação de serviços de informática especializada na aprimoração de gestão e estratégias de Marketing
+
+O diretório conta com arquivos referentes a planta baixa feita na ferramenta online draw.io contendo um arquivo draw.io e imagem anexa 
+
+- Arquivo de detalhamento de texto
+
+-Arquivo de detalhamento com planilha de cada dispositivo implantado
+
+
+
+~~Testes e mais testes
+
+~Não finalizado
